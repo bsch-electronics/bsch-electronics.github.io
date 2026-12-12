@@ -1,0 +1,60 @@
+/* =====================================================================
+   COURSE CONTENT: this is the ONLY file you need to edit.
+
+   To add a PDF:
+     1. Upload the PDF to Google Drive.
+     2. Share it: "Anyone with the link" -> Viewer, and in the share
+        settings (gear icon) turn OFF download / print / copy for viewers.
+     3. Copy its link, e.g.
+        https://drive.google.com/file/d/1AbCdEfGh.../view?usp=sharing
+     4. Paste the WHOLE link between the quotes after  drive:
+   Items with drive: "" show as "Coming soon".
+   ===================================================================== */
+
+const SITE = {
+  name: "Venugopal",
+  role: "Senior Lecturer, Electronic Science",
+  college: "Sri GCSR Degree College, Rajam",
+  email: "",            // public email, e.g. "name@example.com" (leave "" to hide)
+  youtube: "",          // channel link (leave "" to hide)
+};
+
+/* What's new: newest first. Keep 3 to 5 lines. */
+const NEWS = [
+  { date: "Dec 2026", text: "Digital Electronics lecture notes, Units 1 to 5, added." },
+];
+
+const COURSES = [
+  {
+    id: "de",
+    title: "Digital Electronics",
+    cls: "II BSCH · IV Semester",
+    book: "",
+    sections: [
+      {
+        heading: "Lecture notes",
+        items: [
+          { title: "Unit 1: Number System & Codes", pages: 27, drive: "https://drive.google.com/file/d/1c7o2u34i_lNBaJAMj_yLHbJDFnka0HCh/view?usp=sharing",
+            topics: "Electronic signals, number systems, radix conversion, complements, binary arithmetic, 1's & 2's complement subtraction, binary codes" },
+          { title: "Unit 2: Boolean Algebra and Theorems", pages: 25, drive: "https://drive.google.com/file/d/1wW7KwIglx4L7o7kid18i8U9W8tzAcvC-/view?usp=sharing",
+            topics: "Binary logic, Boolean axioms and theorems, logic gates, Boolean functions, NAND/NOR universal gates, Karnaugh maps" },
+          { title: "Unit 3: Combinational Digital Circuits", pages: 28, drive: "https://drive.google.com/file/d/1upqi0hrSTsFqT4neLC-o6B9Sll7Ewn-X/view?usp=sharing",
+            topics: "Design procedure, arithmetic circuits, decoders, encoders, multiplexers, de-multiplexers, magnitude comparator, IC logic families" },
+          { title: "Unit 4: Sequential Digital Circuits", pages: 32, drive: "https://drive.google.com/file/d/1bzMA8QNrJ0kJPFfmNNu_S7tN2l608sfN/view?usp=sharing",
+            topics: "Flip-flops, excitation tables, registers, counters" },
+          { title: "Unit 5: Memory Devices", pages: 10, drive: "https://drive.google.com/file/d/13z50HIScdEILDmey0GyxlS6RyE5m5Ayv/view?usp=sharing",
+            topics: "Memory operations, types of memory, PLA, PAL" },
+        ],
+      },
+      {
+        heading: "Lab manual",
+        items: [
+          { title: "Experiment 1: ___", drive: "" },
+          { title: "Experiment 2: ___", drive: "" },
+        ],
+      },
+    ],
+  },
+  /* To add another course, copy the block above (from { to },)
+     and paste it here with a new short id. */
+];

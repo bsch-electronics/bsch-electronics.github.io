@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course Resources | Dept. of Electronics, Sri GCSR Degree College</title>
+<meta name="description" content="Lecture notes and lab manuals for Electronics students at Sri GCSR Degree College, Rajam.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top"><a href="index.html">Electronics Course Resources</a>
+  <nav><a href="#courses">Courses</a><a href="#about">About</a></nav></div>
+<div class="wrap">
+  <section class="hero">
+    <h1 id="name"></h1>
+    <p class="role" id="role"></p>
+    <p id="college"></p>
+  </section>
+
+  <section class="card news" aria-labelledby="newsh">
+    <h2 id="newsh">What's new</h2>
+    <ul id="news"></ul>
+  </section>
+
+  <h2 id="courses">Courses</h2>
+  <div class="grid" id="grid"></div>
+
+  <section class="card" id="about" style="margin-top:1.2rem">
+    <h2>About</h2>
+    <p>Notes and lab material prepared for students of the Department of Electronics. Read them online on any phone or computer.</p>
+    <p id="contact"></p>
+  </section>
+</div>
+<footer id="foot"></footer>
+<script src="courses.js"></script>
+<script>
+document.getElementById('name').textContent = SITE.name;
+document.getElementById('role').textContent = SITE.role;
+document.getElementById('college').textContent = SITE.college;
+document.getElementById('foot').textContent = '© ' + new Date().getFullYear() + ' ' + SITE.name + ', ' + SITE.college;
+document.getElementById('news').innerHTML = NEWS.map(n => `<li><b>${n.date}</b> · ${n.text}</li>`).join('');
+document.getElementById('grid').innerHTML = COURSES.map(c => {
+  const all = c.sections.flatMap(s => s.items), ready = all.filter(i => i.drive).length;
+  return `<a class="card course" href="course.html?c=${c.id}"><h3>${c.title}</h3><p>${c.cls}</p>
+    <span class="count">${ready} of ${all.length} available</span></a>`;
+}).join('');
+const bits = [];
+if (SITE.email) bits.push(`Email: <a href="mailto:${SITE.email}">${SITE.email}</a>`);
+if (SITE.youtube) bits.push(`<a href="${SITE.youtube}">YouTube channel</a>`);
+document.getElementById('contact').innerHTML = bits.join(' · ');
+</script>
+</body>
+</html>

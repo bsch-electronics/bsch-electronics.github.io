@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read | Electronics Course Resources</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top"><a href="index.html">Electronics Course Resources</a>
+  <nav><a href="index.html#courses">All courses</a></nav></div>
+<div class="wrap">
+  <p class="back"><a id="back" href="index.html">← Back</a></p>
+  <h2 id="title"></h2>
+  <iframe class="viewer" id="viewer" title="Document viewer" allow="autoplay"></iframe>
+</div>
+<script src="courses.js"></script>
+<script>
+const q = new URLSearchParams(location.search);
+const c = COURSES.find(x => x.id === q.get('c'));
+const it = c && c.sections[+q.get('s')] && c.sections[+q.get('s')].items[+q.get('i')];
+if (!it || !it.drive) { location.href = 'index.html'; }
+else {
+  document.title = it.title + ' | ' + c.title;
+  document.getElementById('title').textContent = c.title + ' · ' + it.title;
+  document.getElementById('back').href = 'course.html?c=' + c.id;
+  // Turn any Google Drive share link into the embedded preview link
+  const m = it.drive.match(/\/d\/([^/?#]+)/) || it.drive.match(/[?&]id=([^&#]+)/);
+  document.getElementById('viewer').src = m ? 'https://drive.google.com/file/d/' + m[1] + '/preview' : it.drive;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course | Electronics Course Resources</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top"><a href="index.html">Electronics Course Resources</a>
+  <nav><a href="index.html#courses">All courses</a></nav></div>
+<div class="wrap">
+  <p class="back"><a href="index.html">← Back to courses</a></p>
+  <section class="hero" style="padding-top:.5rem">
+    <h1 id="title"></h1><p class="role" id="cls"></p><p class="book" id="book"></p>
+  </section>
+  <div id="sections"></div>
+</div>
+<footer id="foot"></footer>
+<script src="courses.js"></script>
+<script>
+const id = new URLSearchParams(location.search).get('c');
+const c = COURSES.find(x => x.id === id) || COURSES[0];
+document.title = c.title + ' | Electronics Course Resources';
+document.getElementById('title').textContent = c.title;
+document.getElementById('cls').textContent = c.cls;
+document.getElementById('book').textContent = c.book ? 'Textbook: ' + c.book : '';
+document.getElementById('foot').textContent = '© ' + new Date().getFullYear() + ' ' + SITE.name + ', ' + SITE.college;
+document.getElementById('sections').innerHTML = c.sections.map((s, si) => `
+  <section class="card"><h2>${s.heading}</h2><ul class="list">
+  ${s.items.map((it, ii) => `<li><div><strong>${it.title}</strong>
+      ${it.topics ? `<div class="book">${it.topics}</div>` : ''}</div>
+    ${it.drive ? `<a class="btn" href="view.html?c=${c.id}&s=${si}&i=${ii}">Read${it.pages ? ' · ' + it.pages + ' pp' : ''}</a>`
+               : '<span class="soon">Coming soon</span>'}</li>`).join('')}
+  </ul></section>`).join('');
+</script>
+</body>
+</html>
