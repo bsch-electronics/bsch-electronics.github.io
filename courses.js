@@ -29,9 +29,59 @@ const NEWS = [
 
 const COURSES = [
   {
+    id: "aif",
+    title: "AI Fundamentals",
+    cls: "I Semester · Skill Enhancement Course 1",
+    book: "",
+    sections: [
+      {
+        heading: "Lecture notes",
+        items: [
+          { title: "Unit 1: AI and its Subfields", pages: 16,
+            drive: "https://drive.google.com/file/d/1JN30syoQkspNg5eI85Nz595Qy9bNDFqD/view?usp=sharing",
+            topics: "Introduction, history and definition of AI, artificial general intelligence, industry applications, challenges; knowledge engineering, machine learning, computer vision, NLP, robotics" },
+          { title: "Unit 2: Applications of AI", pages: 16,
+            drive: "https://drive.google.com/file/d/1KtIiBvuBuBpDrUv1sZqhd7zFUn3FZpeE/view?usp=sharing",
+            topics: "AI in healthcare, finance, retail, agriculture, education and transportation" },
+          { title: "Unit 3: Bias and Fairness in AI Systems", pages: 10,
+            drive: "https://drive.google.com/file/d/1MqwmTEZJPkYoflxw8c2rQgA9fwc-Qrbb/view?usp=sharing",
+            topics: "Ethics in AI, bias and fairness, transparency, accountability, security, privacy, inclusivity, sustainability, robustness, reliability" },
+          { title: "Unit 4: AI in Research, Generative AI and Prompt Engineering", pages: 11,
+            drive: "https://drive.google.com/file/d/18rrTzfqqhU72XK6oT5mqT-iY5e0DRJoK/view?usp=sharing",
+            topics: "AI in experimentation and multidisciplinary research, generative AI, ChatGPT, Hugging Face, Gemini, Perplexity, prompt engineering, emerging trends" },
+          { title: "Unit 5: Applications of Prompt Engineering", pages: 8,
+            drive: "https://drive.google.com/file/d/1XGrKZNNAJM6eys9jRrjIMhI2if_qI8uP/view?usp=sharing",
+            topics: "Prompt engineering in education, business and content creation: creative writing and design, video scripts, slides, thumbnails and channel branding" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "ai",
+    title: "Applications of Artificial Intelligence",
+    cls: "II Semester · Skill Enhancement Course 2",
+    book: "",
+    sections: [
+      {
+        heading: "Lecture notes",
+        items: [
+          { title: "Unit 1: Infrastructure and Platforms for Building Applications using AI", pages: 17,
+            drive: "https://drive.google.com/file/d/1ulc9ur64Y8FuvviJ0lc8gNUAvnvG9WP2/view?usp=sharing",
+            topics: "AI hardware: CPU, GPU, TPU, NPU, RAM, VRAM, HDD, SSD; online and desktop platforms such as Google AutoML, H2O.ai and Teachable Machine" },
+          { title: "Unit 2: Foundations of Data: Types, Ethics and Utility in Building Applications using AI", pages: 17,
+            drive: "https://drive.google.com/file/d/1B_uzW9a21N7lEficHGOH3FJYUpdwpPtS/view?usp=sharing",
+            topics: "Data as the fuel for AI, data vs information vs knowledge, structured and unstructured data, data modalities and formats, data repositories" },
+          { title: "Unit 3: The AI Data Pipeline: From Collection to Model Readiness", pages: 14,
+            drive: "https://drive.google.com/file/d/17jb37RJgArrdapjKndPI0SxG-4H3YeT3/view?usp=sharing",
+            topics: "Pipeline stages and components, data collection methods (surveys, sensors and IoT, logs, web scraping, APIs), annotation, preprocessing, splitting" },
+        ],
+      },
+    ],
+  },
+  {
     id: "de",
     title: "Digital Electronics",
-    cls: "II BSCH · IV Semester",
+    cls: "IV Semester",
     book: "",
     sections: [
       {
@@ -61,56 +111,6 @@ const COURSES = [
           { title: "Experiment 3: Realization of Basic Gates Using Universal Gates", pages: 4,
             drive: "https://drive.google.com/file/d/1u16zTwnJRoGRXRYbiZ4IX3ysX6uHIfwT/view?usp=sharing",
             topics: "Basic gates realized using NAND (7400) and NOR (7402) gates" },
-        ],
-      },
-    ],
-  },
-  {
-    id: "ai",
-    title: "Applications of Artificial Intelligence",
-    cls: "II Semester · Skill Enhancement Course 2",
-    book: "",
-    sections: [
-      {
-        heading: "Lecture notes",
-        items: [
-          { title: "Unit 1: Infrastructure and Platforms for Building Applications using AI", pages: 17,
-            drive: "https://drive.google.com/file/d/1ulc9ur64Y8FuvviJ0lc8gNUAvnvG9WP2/view?usp=sharing",
-            topics: "AI hardware: CPU, GPU, TPU, NPU, RAM, VRAM, HDD, SSD; online and desktop platforms such as Google AutoML, H2O.ai and Teachable Machine" },
-          { title: "Unit 2: Foundations of Data: Types, Ethics and Utility in Building Applications using AI", pages: 17,
-            drive: "https://drive.google.com/file/d/1B_uzW9a21N7lEficHGOH3FJYUpdwpPtS/view?usp=sharing",
-            topics: "Data as the fuel for AI, data vs information vs knowledge, structured and unstructured data, data modalities and formats, data repositories" },
-          { title: "Unit 3: The AI Data Pipeline: From Collection to Model Readiness", pages: 14,
-            drive: "https://drive.google.com/file/d/17jb37RJgArrdapjKndPI0SxG-4H3YeT3/view?usp=sharing",
-            topics: "Pipeline stages and components, data collection methods (surveys, sensors and IoT, logs, web scraping, APIs), annotation, preprocessing, splitting" },
-        ],
-      },
-    ],
-  },
-  {
-    id: "aif",
-    title: "AI Fundamentals",
-    cls: "I Semester · Skill Enhancement Course 1",
-    book: "",
-    sections: [
-      {
-        heading: "Lecture notes",
-        items: [
-          { title: "Unit 1: AI and its Subfields", pages: 16,
-            drive: "https://drive.google.com/file/d/1JN30syoQkspNg5eI85Nz595Qy9bNDFqD/view?usp=sharing",
-            topics: "Introduction, history and definition of AI, artificial general intelligence, industry applications, challenges; knowledge engineering, machine learning, computer vision, NLP, robotics" },
-          { title: "Unit 2: Applications of AI", pages: 16,
-            drive: "https://drive.google.com/file/d/1KtIiBvuBuBpDrUv1sZqhd7zFUn3FZpeE/view?usp=sharing",
-            topics: "AI in healthcare, finance, retail, agriculture, education and transportation" },
-          { title: "Unit 3: Bias and Fairness in AI Systems", pages: 10,
-            drive: "https://drive.google.com/file/d/1MqwmTEZJPkYoflxw8c2rQgA9fwc-Qrbb/view?usp=sharing",
-            topics: "Ethics in AI, bias and fairness, transparency, accountability, security, privacy, inclusivity, sustainability, robustness, reliability" },
-          { title: "Unit 4: AI in Research, Generative AI and Prompt Engineering", pages: 11,
-            drive: "https://drive.google.com/file/d/18rrTzfqqhU72XK6oT5mqT-iY5e0DRJoK/view?usp=sharing",
-            topics: "AI in experimentation and multidisciplinary research, generative AI, ChatGPT, Hugging Face, Gemini, Perplexity, prompt engineering, emerging trends" },
-          { title: "Unit 5: Applications of Prompt Engineering", pages: 8,
-            drive: "https://drive.google.com/file/d/1XGrKZNNAJM6eys9jRrjIMhI2if_qI8uP/view?usp=sharing",
-            topics: "Prompt engineering in education, business and content creation: creative writing and design, video scripts, slides, thumbnails and channel branding" },
         ],
       },
     ],
