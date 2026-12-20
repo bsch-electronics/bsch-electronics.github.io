@@ -21,6 +21,7 @@ const SITE = {
 
 /* What's new: newest first. Keep 3 to 5 lines. */
 const NEWS = [
+  { date: "Dec 2026", text: "New course: AI Fundamentals (II Semester), Units 1 to 5 added." },
   { date: "Dec 2026", text: "New course: Applications of Artificial Intelligence (II Semester), Units 1 to 3 added." },
   { date: "Dec 2026", text: "Digital Electronics lab manual, Experiments 1 to 3, added." },
   { date: "Dec 2026", text: "Digital Electronics lecture notes, Units 1 to 5, added." },
@@ -82,6 +83,34 @@ const COURSES = [
           { title: "Unit 3: The AI Data Pipeline: From Collection to Model Readiness", pages: 14,
             drive: "https://drive.google.com/file/d/17jb37RJgArrdapjKndPI0SxG-4H3YeT3/view?usp=sharing",
             topics: "Pipeline stages and components, data collection methods (surveys, sensors and IoT, logs, web scraping, APIs), annotation, preprocessing, splitting" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "aif",
+    title: "AI Fundamentals",
+    cls: "II Semester · Skill Enhancement Course 1",
+    book: "",
+    sections: [
+      {
+        heading: "Lecture notes",
+        items: [
+          { title: "Unit 1: AI and its Subfields", pages: 16,
+            drive: "https://drive.google.com/file/d/1JN30syoQkspNg5eI85Nz595Qy9bNDFqD/view?usp=sharing",
+            topics: "Introduction, history and definition of AI, artificial general intelligence, industry applications, challenges; knowledge engineering, machine learning, computer vision, NLP, robotics" },
+          { title: "Unit 2: Applications of AI", pages: 16,
+            drive: "https://drive.google.com/file/d/1KtIiBvuBuBpDrUv1sZqhd7zFUn3FZpeE/view?usp=sharing",
+            topics: "AI in healthcare, finance, retail, agriculture, education and transportation" },
+          { title: "Unit 3: Bias and Fairness in AI Systems", pages: 10,
+            drive: "https://drive.google.com/file/d/1MqwmTEZJPkYoflxw8c2rQgA9fwc-Qrbb/view?usp=sharing",
+            topics: "Ethics in AI, bias and fairness, transparency, accountability, security, privacy, inclusivity, sustainability, robustness, reliability" },
+          { title: "Unit 4: AI in Research, Generative AI and Prompt Engineering", pages: 11,
+            drive: "https://drive.google.com/file/d/18rrTzfqqhU72XK6oT5mqT-iY5e0DRJoK/view?usp=sharing",
+            topics: "AI in experimentation and multidisciplinary research, generative AI, ChatGPT, Hugging Face, Gemini, Perplexity, prompt engineering, emerging trends" },
+          { title: "Unit 5: Applications of Prompt Engineering", pages: 8,
+            drive: "https://drive.google.com/file/d/1XGrKZNNAJM6eys9jRrjIMhI2if_qI8uP/view?usp=sharing",
+            topics: "Prompt engineering in education, business and content creation: creative writing and design, video scripts, slides, thumbnails and channel branding" },
         ],
       },
     ],
