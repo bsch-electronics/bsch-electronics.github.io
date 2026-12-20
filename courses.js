@@ -50,8 +50,8 @@ const COURSES = [
       {
         heading: "Lab experiments",
         items: [
-          { title: "Experiment 1: Verification of the Truth Tables of Logic Gates", pages: 3,
-            drive: "https://drive.google.com/file/d/1QcntweLHzI46VJXigb9o6bLikwwGcQ1D/view?usp=sharing",
+          { title: "Experiment 1: Verification of the Truth Tables of Logic Gates", pages: 4,
+            drive: "https://drive.google.com/file/d/1sQhE6gAPMFyoCxltNtl_9jzaQNpFz4n0/view?usp=sharing",
             topics: "AND, OR, NOT, EX-OR, NAND and NOR gates using ICs 7408, 7432, 7404, 7486, 7400, 7402" },
           { title: "Experiment 2: Realization of Basic Gates Using Discrete Components", pages: 4,
             drive: "https://drive.google.com/file/d/1lk4nuCsNHNVgVf4SnEvsRT9Rw3sP_Q_a/view?usp=sharing",
