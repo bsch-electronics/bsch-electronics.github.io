@@ -12,7 +12,7 @@
    ===================================================================== */
 
 const SITE = {
-  name: "Venugopal",
+  name: "K Venugopala Rao",
   role: "Senior Lecturer, Electronic Science",
   college: "Sri GCSR Degree College, Rajam",
   email: "",            // public email, e.g. "name@example.com" (leave "" to hide)
