@@ -21,7 +21,7 @@ const SITE = {
 
 /* What's new: newest first. Keep 3 to 5 lines. */
 const NEWS = [
-  { date: "Dec 2026", text: "New course: AI Fundamentals (II Semester), Units 1 to 5 added." },
+  { date: "Dec 2026", text: "New course: AI Fundamentals (I Semester), Units 1 to 5 added." },
   { date: "Dec 2026", text: "New course: Applications of Artificial Intelligence (II Semester), Units 1 to 3 added." },
   { date: "Dec 2026", text: "Digital Electronics lab manual, Experiments 1 to 3, added." },
   { date: "Dec 2026", text: "Digital Electronics lecture notes, Units 1 to 5, added." },
@@ -68,7 +68,7 @@ const COURSES = [
   {
     id: "ai",
     title: "Applications of Artificial Intelligence",
-    cls: "II Semester",
+    cls: "II Semester · Skill Enhancement Course 2",
     book: "",
     sections: [
       {
@@ -90,7 +90,7 @@ const COURSES = [
   {
     id: "aif",
     title: "AI Fundamentals",
-    cls: "II Semester · Skill Enhancement Course 1",
+    cls: "I Semester · Skill Enhancement Course 1",
     book: "",
     sections: [
       {
