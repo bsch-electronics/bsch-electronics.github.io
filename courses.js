@@ -21,6 +21,7 @@ const SITE = {
 
 /* What's new: newest first. Keep 3 to 5 lines. */
 const NEWS = [
+  { date: "Dec 2026", text: "Digital Electronics lab manual, Experiments 1 to 3, added." },
   { date: "Dec 2026", text: "Digital Electronics lecture notes, Units 1 to 5, added." },
 ];
 
@@ -47,10 +48,17 @@ const COURSES = [
         ],
       },
       {
-        heading: "Lab manual",
+        heading: "Lab experiments",
         items: [
-          { title: "Experiment 1: ___", drive: "" },
-          { title: "Experiment 2: ___", drive: "" },
+          { title: "Experiment 1: Verification of the Truth Tables of Logic Gates", pages: 3,
+            drive: "https://drive.google.com/file/d/1QcntweLHzI46VJXigb9o6bLikwwGcQ1D/view?usp=sharing",
+            topics: "AND, OR, NOT, EX-OR, NAND and NOR gates using ICs 7408, 7432, 7404, 7486, 7400, 7402" },
+          { title: "Experiment 2: Realization of Basic Gates Using Discrete Components", pages: 4,
+            drive: "https://drive.google.com/file/d/1lk4nuCsNHNVgVf4SnEvsRT9Rw3sP_Q_a/view?usp=sharing",
+            topics: "AND, OR and NOT gates built with resistors, diodes (1N4007) and a transistor (BC107)" },
+          { title: "Experiment 3: Realization of Basic Gates Using Universal Gates", pages: 4,
+            drive: "https://drive.google.com/file/d/1u16zTwnJRoGRXRYbiZ4IX3ysX6uHIfwT/view?usp=sharing",
+            topics: "Basic gates realized using NAND (7400) and NOR (7402) gates" },
         ],
       },
     ],
