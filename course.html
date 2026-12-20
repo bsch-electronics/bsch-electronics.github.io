@@ -17,7 +17,7 @@
   <div id="sections"></div>
 </div>
 <footer id="foot"></footer>
-<script src="courses.js"></script>
+<script>document.write('<script src="courses.js?v=' + Date.now() + '"><\/script>')</script>
 <script>
 const id = new URLSearchParams(location.search).get('c');
 const c = COURSES.find(x => x.id === id) || COURSES[0];

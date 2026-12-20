@@ -14,7 +14,7 @@
   <h2 id="title"></h2>
   <iframe class="viewer" id="viewer" title="Document viewer" allow="autoplay"></iframe>
 </div>
-<script src="courses.js"></script>
+<script>document.write('<script src="courses.js?v=' + Date.now() + '"><\/script>')</script>
 <script>
 const q = new URLSearchParams(location.search);
 const c = COURSES.find(x => x.id === q.get('c'));

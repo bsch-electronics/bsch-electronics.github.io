@@ -32,7 +32,7 @@
   </section>
 </div>
 <footer id="foot"></footer>
-<script src="courses.js"></script>
+<script>document.write('<script src="courses.js?v=' + Date.now() + '"><\/script>')</script>
 <script>
 document.getElementById('name').textContent = SITE.name;
 document.getElementById('role').textContent = SITE.role;
