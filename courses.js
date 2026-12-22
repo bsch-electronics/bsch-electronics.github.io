@@ -21,6 +21,7 @@ const SITE = {
 
 /* What's new: newest first. Keep 3 to 5 lines. */
 const NEWS = [
+  { date: "Dec 2026", text: "Digital Electronics lab: Experiments 4 and 5 added." },
   { date: "Dec 2026", text: "New course: AI Fundamentals (I Semester), Units 1 to 5 added." },
   { date: "Dec 2026", text: "New course: Applications of Artificial Intelligence (II Semester), Units 1 to 3 added." },
   { date: "Dec 2026", text: "Digital Electronics lab manual, Experiments 1 to 3, added." },
@@ -117,6 +118,12 @@ const COURSES = [
           { title: "Experiment 3: Realization of Basic Gates Using Universal Gates", pages: 4,
             drive: "https://drive.google.com/file/d/1u16zTwnJRoGRXRYbiZ4IX3ysX6uHIfwT/view?usp=sharing",
             topics: "Basic gates realized using NAND (7400) and NOR (7402) gates" },
+          { title: "Experiment 4: Half Adder and Full Adder Using Gates", pages: 6,
+            drive: "https://drive.google.com/file/d/1Y60XrydC671jb3ssfE6C6VhdZxSNeMqF/view?usp=sharing",
+            topics: "Design and verify half and full adders using EX-OR (7486), AND (7408) and OR (7432) gates" },
+          { title: "Experiment 5: Half Subtractor and Full Subtractor Using Gates", pages: 5,
+            drive: "https://drive.google.com/file/d/1NwRGZW-mQG9iPlI_g0wAEjG2c94IZvco/view?usp=sharing",
+            topics: "Design and verify half and full subtractors using EX-OR (7486), AND (7408), OR (7432) and NOT (7404) gates" },
         ],
       },
     ],
