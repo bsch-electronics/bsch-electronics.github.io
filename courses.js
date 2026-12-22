@@ -21,11 +21,11 @@ const SITE = {
 
 /* What's new: newest first. Keep 3 to 5 lines. */
 const NEWS = [
+  { date: "Dec 2026", text: "New course: Circuit Theory and Electronic Devices (III Semester), Units 2 to 5 added." },
   { date: "Dec 2026", text: "Digital Electronics lab: Experiments 4 and 5 added." },
   { date: "Dec 2026", text: "New course: AI Fundamentals (I Semester), Units 1 to 5 added." },
   { date: "Dec 2026", text: "New course: Applications of Artificial Intelligence (II Semester), Units 1 to 3 added." },
   { date: "Dec 2026", text: "Digital Electronics lab manual, Experiments 1 to 3, added." },
-  { date: "Dec 2026", text: "Digital Electronics lecture notes, Units 1 to 5, added." },
 ];
 
 const COURSES = [
@@ -79,6 +79,34 @@ const COURSES = [
           { title: "Unit 3: The AI Data Pipeline: From Collection to Model Readiness", pages: 14,
             drive: "https://drive.google.com/file/d/17jb37RJgArrdapjKndPI0SxG-4H3YeT3/view?usp=sharing",
             topics: "Pipeline stages and components, data collection methods (surveys, sensors and IoT, logs, web scraping, APIs), annotation, preprocessing, splitting" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "ct",
+    img: "photo-ct.webp",
+    credit: { by: "Kae", license: "Public domain", url: "https://commons.wikimedia.org/wiki/File:Componentes.JPG" },
+    title: "Circuit Theory and Electronic Devices",
+    cls: "III Semester",
+    book: "",
+    sections: [
+      {
+        heading: "Lecture notes",
+        items: [
+          { title: "Unit 1", pages: 0, drive: "", topics: "" },
+          { title: "Unit 2: Passive Networks & Network Theorems", pages: 10,
+            drive: "https://drive.google.com/file/d/1gn25AC-NpIxKrds1UuPL_gdmt06JsXiQ/view?usp=sharing",
+            topics: "Branch current method, nodal analysis, superposition, Thevenin's, Norton's, maximum power transfer, Millman's and reciprocity theorems" },
+          { title: "Unit 3: Frequency Response of RC, RL and RLC Circuits", pages: 18,
+            drive: "https://drive.google.com/file/d/17oqpimV_Y0aZLRt1ZMKek7MRVhOO5Ly7/view?usp=sharing",
+            topics: "RC and RL circuits as low-pass and high-pass filters, passive differentiator and integrator, series and parallel resonance, Q-factor" },
+          { title: "Unit 4: BJT, FET and UJT", pages: 23,
+            drive: "https://drive.google.com/file/d/1Rlm5yXTUC6i5qeZaSu8H5RBttjWR5Qd-/view?usp=sharing",
+            topics: "BJT CE characteristics and h-parameters, JFET and MOSFET, advantages of FET over BJT, UJT and UJT relaxation oscillator" },
+          { title: "Unit 5: Power Supplies & Photoelectric Devices", pages: 12,
+            drive: "https://drive.google.com/file/d/1M054aKpyVg6NK15D08HP00rE8h5Vhle_/view?usp=sharing",
+            topics: "Half-wave and full-wave rectifiers, efficiency, ripple factor, L-section and π-section filters, 78XX/79XX regulators, LED, photodiode, LDR" },
         ],
       },
     ],
