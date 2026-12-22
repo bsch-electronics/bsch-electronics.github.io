@@ -31,6 +31,7 @@
     <p id="contact"></p>
   </section>
 </div>
+<p class="credit" id="credit"></p>
 <footer id="foot"></footer>
 <script>document.write('<script src="courses.js?v=' + Date.now() + '"><\/script>')</script>
 <script>
@@ -41,7 +42,7 @@ document.getElementById('foot').textContent = '© ' + new Date().getFullYear() +
 document.getElementById('news').innerHTML = NEWS.map(n => `<li><b>${n.date}</b> · ${n.text}</li>`).join('');
 document.getElementById('grid').innerHTML = COURSES.map(c => {
   const all = c.sections.flatMap(s => s.items), ready = all.filter(i => i.drive).length;
-  const ico = c.icon ? `<span class="ico" style="color:${c.color};background:${c.color}1a" aria-hidden="true">${ICONS[c.icon]}</span>` : '';
+  const ico = c.img ? `<img class="ico" src="${c.img}" alt="" loading="lazy">` : '';
   return `<a class="card course" href="course.html?c=${c.id}">${ico}<span class="txt"><h3>${c.title}</h3><p>${c.cls}</p>
     <span class="count">${ready} of ${all.length} available</span></span></a>`;
 }).join('');
@@ -49,6 +50,8 @@ const bits = [];
 if (SITE.email) bits.push(`Email: <a href="mailto:${SITE.email}">${SITE.email}</a>`);
 if (SITE.youtube) bits.push(`<a href="${SITE.youtube}">YouTube channel</a>`);
 document.getElementById('contact').innerHTML = bits.join(' · ');
+const cr = COURSES.filter(c => c.credit).map(c => `<a href="${c.credit.url}">${c.title}</a> (${c.credit.by}, ${c.credit.license})`);
+if (cr.length) document.getElementById('credit').innerHTML = 'Course photos via Wikimedia Commons: ' + cr.join('; ');
 </script>
 </body>
 </html>
