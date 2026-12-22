@@ -11,6 +11,13 @@
    Items with drive: "" show as "Coming soon".
    ===================================================================== */
 
+/* Course icons (drawn as simple line art; colour is set per course below). */
+const ICONS = {
+  network: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M10 14l14-4M10 14l14 10M10 14l14 14M10 34l14-24M10 34l14-10M10 34l14 4M24 10l14 14M24 24l14 0M24 38l14-14"/><circle cx="10" cy="14" r="4" fill="#fff"/><circle cx="10" cy="34" r="4" fill="#fff"/><circle cx="24" cy="10" r="4" fill="#fff"/><circle cx="24" cy="24" r="4" fill="#fff"/><circle cx="24" cy="38" r="4" fill="#fff"/><circle cx="38" cy="24" r="4.5" fill="currentColor"/></svg>',
+  robot: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6v6"/><circle cx="24" cy="5" r="2" fill="currentColor"/><rect x="9" y="12" width="30" height="24" rx="7"/><circle cx="18" cy="23" r="3" fill="currentColor"/><circle cx="30" cy="23" r="3" fill="currentColor"/><path d="M19 30h10M5 21v8M43 21v8M17 36v6h14v-6"/></svg>',
+  gate: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 11h9a13 13 0 0 1 0 26h-9z"/><path d="M4 18h11M4 30h11M37 24h7"/><circle cx="4" cy="18" r="1.6" fill="currentColor"/><circle cx="4" cy="30" r="1.6" fill="currentColor"/><circle cx="44" cy="24" r="1.6" fill="currentColor"/><text x="22" y="28" font-family="Arial" font-size="10" font-weight="bold" fill="currentColor" stroke="none" text-anchor="middle">&amp;</text></svg>',
+};
+
 const SITE = {
   name: "K Venugopala Rao",
   role: "Senior Lecturer, Electronic Science",
@@ -30,6 +37,7 @@ const NEWS = [
 const COURSES = [
   {
     id: "aif",
+    icon: "network", color: "#4a5bb5",
     title: "AI Fundamentals",
     cls: "I Semester · Skill Enhancement Course 1",
     book: "",
@@ -58,6 +66,7 @@ const COURSES = [
   },
   {
     id: "ai",
+    icon: "robot", color: "#b5533c",
     title: "Applications of Artificial Intelligence",
     cls: "II Semester · Skill Enhancement Course 2",
     book: "",
@@ -80,6 +89,7 @@ const COURSES = [
   },
   {
     id: "de",
+    icon: "gate", color: "#0f5c63",
     title: "Digital Electronics",
     cls: "IV Semester",
     book: "",

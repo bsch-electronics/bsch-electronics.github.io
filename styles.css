@@ -32,3 +32,10 @@ h2{margin:0 0 .6rem;font-size:1.3rem;color:var(--accent)}
 .back{font-family:Arial,sans-serif;font-size:.9rem}
 footer{text-align:center;font-family:Arial,sans-serif;font-size:.85rem;color:var(--muted);padding:1.5rem}
 @media (max-width:600px){.hero h1{font-size:1.7rem}.top nav a{margin-left:.8rem}.list li{flex-direction:column;align-items:flex-start;gap:.4rem}}
+.ico{width:56px;height:56px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ico svg{width:36px;height:36px}
+.course{display:flex;gap:1rem;align-items:flex-start}
+.course .txt{min-width:0}
+.hero.withico{display:flex;gap:1.2rem;align-items:center}
+.hero.withico .ico{width:72px;height:72px;border-radius:18px}
+.hero.withico .ico svg{width:46px;height:46px}

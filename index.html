@@ -41,8 +41,9 @@ document.getElementById('foot').textContent = '© ' + new Date().getFullYear() +
 document.getElementById('news').innerHTML = NEWS.map(n => `<li><b>${n.date}</b> · ${n.text}</li>`).join('');
 document.getElementById('grid').innerHTML = COURSES.map(c => {
   const all = c.sections.flatMap(s => s.items), ready = all.filter(i => i.drive).length;
-  return `<a class="card course" href="course.html?c=${c.id}"><h3>${c.title}</h3><p>${c.cls}</p>
-    <span class="count">${ready} of ${all.length} available</span></a>`;
+  const ico = c.icon ? `<span class="ico" style="color:${c.color};background:${c.color}1a" aria-hidden="true">${ICONS[c.icon]}</span>` : '';
+  return `<a class="card course" href="course.html?c=${c.id}">${ico}<span class="txt"><h3>${c.title}</h3><p>${c.cls}</p>
+    <span class="count">${ready} of ${all.length} available</span></span></a>`;
 }).join('');
 const bits = [];
 if (SITE.email) bits.push(`Email: <a href="mailto:${SITE.email}">${SITE.email}</a>`);

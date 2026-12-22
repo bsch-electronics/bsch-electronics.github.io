@@ -11,8 +11,9 @@
   <nav><a href="index.html#courses">All courses</a></nav></div>
 <div class="wrap">
   <p class="back"><a href="index.html">← Back to courses</a></p>
-  <section class="hero" style="padding-top:.5rem">
-    <h1 id="title"></h1><p class="role" id="cls"></p><p class="book" id="book"></p>
+  <section class="hero withico" style="padding-top:.5rem">
+    <span class="ico" id="ico" aria-hidden="true"></span>
+    <div><h1 id="title"></h1><p class="role" id="cls"></p><p class="book" id="book"></p></div>
   </section>
   <div id="sections"></div>
 </div>
@@ -23,6 +24,7 @@ const id = new URLSearchParams(location.search).get('c');
 const c = COURSES.find(x => x.id === id) || COURSES[0];
 document.title = c.title + ' | Electronics Course Resources';
 document.getElementById('title').textContent = c.title;
+const ic = document.getElementById('ico'); if (c.icon) { ic.innerHTML = ICONS[c.icon]; ic.style.color = c.color; ic.style.background = c.color + '1a'; } else ic.remove();
 document.getElementById('cls').textContent = c.cls;
 document.getElementById('book').textContent = c.book ? 'Textbook: ' + c.book : '';
 document.getElementById('foot').textContent = '© ' + new Date().getFullYear() + ' ' + SITE.name + ', ' + SITE.college;
