@@ -21,11 +21,11 @@ const SITE = {
 
 /* What's new: newest first. Keep 3 to 5 lines. */
 const NEWS = [
+  { date: "Dec 2026", text: "New course: Robotics and Its Applications (V Semester), Units 1 to 5 added." },
   { date: "Dec 2026", text: "New course: Circuit Theory and Electronic Devices (III Semester), Units 2 to 5 added." },
   { date: "Dec 2026", text: "Digital Electronics lab: Experiments 4 and 5 added." },
   { date: "Dec 2026", text: "New course: AI Fundamentals (I Semester), Units 1 to 5 added." },
   { date: "Dec 2026", text: "New course: Applications of Artificial Intelligence (II Semester), Units 1 to 3 added." },
-  { date: "Dec 2026", text: "Digital Electronics lab manual, Experiments 1 to 3, added." },
 ];
 
 const COURSES = [
@@ -152,6 +152,36 @@ const COURSES = [
           { title: "Experiment 5: Half Subtractor and Full Subtractor Using Gates", pages: 5,
             drive: "https://drive.google.com/file/d/1NwRGZW-mQG9iPlI_g0wAEjG2c94IZvco/view?usp=sharing",
             topics: "Design and verify half and full subtractors using EX-OR (7486), AND (7408), OR (7432) and NOT (7404) gates" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "rob",
+    img: "photo-rob.webp",
+    credit: { by: "Auledas", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:UR16e_robot_arm.png" },
+    title: "Robotics and Its Applications",
+    cls: "V Semester · IoT Minor",
+    book: "",
+    sections: [
+      {
+        heading: "Lecture notes",
+        items: [
+          { title: "Unit 1: Introduction and Foundations of Robotics", pages: 20,
+            drive: "https://drive.google.com/file/d/1xGkSUnul9vKVF7laQKiFMiymjDQbc6NT/view?usp=sharing",
+            topics: "Robot components and characteristics, brief history, types of robots, classification by arm configuration, science and technology of robots, AI in robotics" },
+          { title: "Unit 2: Elements of Robots", pages: 29,
+            drive: "https://drive.google.com/file/d/1o-F0SHIMVD7LZpymNrDHZEYbMhF7c6lj/view?usp=sharing",
+            topics: "Links and joints, D-H parameters, link transformations, actuators, stepper and DC servo motors, transmission systems, sensors, encoders, tachometer, force/torque and proximity sensors, vision system" },
+          { title: "Unit 3: End Effectors", pages: 22,
+            drive: "https://drive.google.com/file/d/1sX5YRjNm_yjyBo9pHZmVNTjVDiaxxBy2/view?usp=sharing",
+            topics: "Classification of end effectors, gripper drive systems, mechanical, adhesive, vacuum and magnetic grippers, hooks and scoops, gripper force analysis, gripper design, active and passive grippers" },
+          { title: "Unit 4: Planning, Navigation and Vision Systems", pages: 29,
+            drive: "https://drive.google.com/file/d/17jJn6_LbBR520FdNGK3U2Jtk_ZpxUKLm/view?usp=sharing",
+            topics: "Path planning: road map, cell decomposition and potential field methods, obstacle avoidance; robotic vision, image representation, object recognition, depth measurement, image compression, visual inspection" },
+          { title: "Unit 5: Robot Programming and Field & Service Robots", pages: 16,
+            drive: "https://drive.google.com/file/d/1CxSTT05bXPoTg6RcmQb45pEWTX8zwTva/view?usp=sharing",
+            topics: "Robot programming methods, robot languages, VAL and RAPID, motion instructions, pick-and-place, manual and automatic modes, subroutine and command-based programming" },
         ],
       },
     ],
