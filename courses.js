@@ -31,8 +31,8 @@ const NEWS = [
 const COURSES = [
   {
     id: "aif",
-    img: "photo-aif.webp",
-    credit: { by: "mikemacmarketing", license: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.jpg" },
+    img: "icon-aif.webp",
+    credit: { by: "Tokumeigakarinoaoshima", license: "CC0", url: "https://commons.wikimedia.org/wiki/File:SoftBank_pepper.JPG" },
     title: "AI Fundamentals",
     cls: "I Semester · Skill Enhancement Course 1",
     book: "",
@@ -61,8 +61,8 @@ const COURSES = [
   },
   {
     id: "ai",
-    img: "photo-ai.webp",
-    credit: { by: "Syced", license: "CC0", url: "https://commons.wikimedia.org/wiki/File:Humanoid_robot_at_Science_Square_Tsukuba.jpg" },
+    img: "icon-ai.webp",
+    credit: { by: "Alexis Doine", license: "CC0", url: "https://commons.wikimedia.org/wiki/File:Jaguar_I-Pace_Waymo_driverless_car_in_Century_City_(August_2024).jpg" },
     title: "Applications of Artificial Intelligence",
     cls: "II Semester · Skill Enhancement Course 2",
     book: "",
@@ -85,8 +85,8 @@ const COURSES = [
   },
   {
     id: "ct",
-    img: "photo-ct.webp",
-    credit: { by: "Kae", license: "Public domain", url: "https://commons.wikimedia.org/wiki/File:Componentes.JPG" },
+    img: "icon-ct.webp",
+    credit: { by: "Cyril Mechkov", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Biasing_battery_diode_vom_1000.jpg" },
     title: "Circuit Theory and Electronic Devices",
     cls: "III Semester",
     book: "",
@@ -113,8 +113,8 @@ const COURSES = [
   },
   {
     id: "co",
-    img: "photo-co.webp",
-    credit: { by: "Pdesousa359", license: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Intel_8086_CPU_Die.JPG" },
+    img: "icon-co.webp",
+    credit: { by: "Davidson F", license: "CC0", url: "https://commons.wikimedia.org/wiki/File:PCWare_IPM41-D3_Motherboard_(53162988285).jpg" },
     title: "Computer Organization",
     cls: "III Semester · Course 7",
     book: "",
@@ -169,8 +169,8 @@ const COURSES = [
   },
   {
     id: "de",
-    img: "photo-de.webp",
-    credit: { by: "Kimmo Palosaari", license: "Public domain", url: "https://commons.wikimedia.org/wiki/File:IC_DIP_chips.JPG" },
+    img: "icon-de.webp",
+    credit: { by: "RetroEditor", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:LED-7-Segment-Display.jpg" },
     title: "Digital Electronics",
     cls: "IV Semester",
     book: "",
@@ -214,8 +214,8 @@ const COURSES = [
   },
   {
     id: "rob",
-    img: "photo-rob.webp",
-    credit: { by: "Auledas", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:UR16e_robot_arm.png" },
+    img: "icon-rob.webp",
+    credit: { by: "Dependability", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:ASEA_and_ABB_industrial_robots.jpg" },
     title: "Robotics and Its Applications",
     cls: "V Semester · IoT Minor",
     book: "",
