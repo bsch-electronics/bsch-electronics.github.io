@@ -88,7 +88,7 @@ const COURSES = [
     img: "icon-ct.webp",
     credit: { by: "Cyril Mechkov", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Biasing_battery_diode_vom_1000.jpg" },
     title: "Circuit Theory and Electronic Devices",
-    cls: "III Semester",
+    cls: "III Semester · Electronics Minor (Course 1)",
     book: "",
     sections: [
       {
@@ -116,7 +116,7 @@ const COURSES = [
     img: "icon-co.webp",
     credit: { by: "Davidson F", license: "CC0", url: "https://commons.wikimedia.org/wiki/File:PCWare_IPM41-D3_Motherboard_(53162988285).jpg" },
     title: "Computer Organization",
-    cls: "III Semester · Course 7",
+    cls: "III Semester · Computer Science (Course 7)",
     book: "",
     sections: [
       {
@@ -172,7 +172,7 @@ const COURSES = [
     img: "icon-de.webp",
     credit: { by: "RetroEditor", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:LED-7-Segment-Display.jpg" },
     title: "Digital Electronics",
-    cls: "IV Semester",
+    cls: "IV Semester · Electronics Minor (Course 2)",
     book: "",
     sections: [
       {
@@ -217,7 +217,7 @@ const COURSES = [
     img: "icon-rob.webp",
     credit: { by: "Dependability", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:ASEA_and_ABB_industrial_robots.jpg" },
     title: "Robotics and Its Applications",
-    cls: "V Semester · IoT Minor",
+    cls: "V Semester · IoT Minor (Course 5)",
     book: "",
     sections: [
       {
@@ -247,7 +247,7 @@ const COURSES = [
     img: "icon-iot.webp",
     credit: { by: "Vowstar", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:NodeMCU_DEVKIT_1.0.jpg" },
     title: "Internet of Things (IoT)",
-    cls: "V Semester · Computer Science (Course 14)",
+    cls: "V Semester · Computer Science (Course 14A)",
     book: "",
     sections: [
       {
